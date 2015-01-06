@@ -32,4 +32,4 @@ Chuyên bán cáp Aux cho iPhone, iPod, iPad trên xe ô tô giá sỉ và lẻ 
 Dây cáp bán ra được bảo hành, hoàn trả tiền trong 1 tháng nên Quý khách hoàn toàn yên tâm.
 
 **·Quý khách muốn đặt hàng qua điện thoại vui lòng liên hệ với hỗ trợ viên của chúng tôi qua số điện thoại **
-**HOTLINE: 090 777 1212** Web: http://www.daycapaux.com/[http://www.daycapaux.com/](http://www.daycapaux.com/)
+**HOTLINE: 090 777 1212** Web: [http://www.daycapaux.com/](http://www.daycapaux.com/)
